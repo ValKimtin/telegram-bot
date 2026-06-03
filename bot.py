@@ -15,7 +15,11 @@ from telegram.ext import (
     ContextTypes,
 )
 
-TOKEN = "8614454045:AAHGQMahxAixYoQ6qdCw0WtXQjfALtUF8Mk"
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+TOKEN = os.getenv("BOT_TOKEN")
 FFMPEG = r"C:\ffmpeg\ffmpeg-2026-05-21-git-0857141823-essentials_build\bin\ffmpeg.exe"
 
 # Твой личный Telegram ID — сюда будут приходить уведомления
